@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Editor Manager",
+  "description": "Pembuat video aksesibel dengan manajer AI yang dikendalikan suara dan teks, mendukung penambahan gambar dan musik.",
+  "requestFramePermissions": ["microphone"]
+}
